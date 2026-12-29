@@ -1,0 +1,12 @@
+{
+  "checkpoint": {
+    "version": 1,
+    "date": "2026-12-29",
+    "root": "0000000000000000000000000000000000000000000000000000000000000000",
+    "leafCount": 0,
+    "prevRoot": null,
+    "createdAt": "2026-12-29T10:50:22.527Z",
+    "note": "genesis checkpoint: anchoring starts here; no user history is claimed for this or earlier dates"
+  },
+  "signature": "Ka8irdpfc29BPLQbb3KKnm2oNPlNgBpBbZbNSFlSR/9ep1TVTlhrJJwhrwMu7pwBIi3X/bUqMgQ6aOQGhbsbCw=="
+}
