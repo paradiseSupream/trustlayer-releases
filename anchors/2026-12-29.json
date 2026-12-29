@@ -2,11 +2,11 @@
   "checkpoint": {
     "version": 1,
     "date": "2026-12-29",
-    "root": "0000000000000000000000000000000000000000000000000000000000000000",
-    "leafCount": 0,
-    "prevRoot": null,
-    "createdAt": "2026-12-29T10:50:22.527Z",
-    "note": "genesis checkpoint: anchoring starts here; no user history is claimed for this or earlier dates"
+    "root": "e0f25d0ad5a0e82fb466271320fdb8eeca180178a0fe7838cbccf231f776e643",
+    "leafCount": 74,
+    "prevRoot": "0000000000000000000000000000000000000000000000000000000000000000",
+    "createdAt": "2026-12-29T11:30:59.915Z",
+    "note": "first real checkpoint; replaces the empty genesis checkpoint published for this date"
   },
-  "signature": "Ka8irdpfc29BPLQbb3KKnm2oNPlNgBpBbZbNSFlSR/9ep1TVTlhrJJwhrwMu7pwBIi3X/bUqMgQ6aOQGhbsbCw=="
+  "signature": "CMhSFV//AXOQ5Nzu9NRVsXe/W+cOj5dE2jLflLkhdGphdD0t3/nGqFVPnV2PPKG8gqvXbOt0UH6eYLq/6JbdCg=="
 }
