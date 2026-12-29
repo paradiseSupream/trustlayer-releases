@@ -1,0 +1,8 @@
+{
+  "algorithm": "Ed25519",
+  "publicKeyBase64Raw": "8hJXuBlwDwOXawFhgcCh6YqF2wlwBlZJBT89WInB968=",
+  "createdAt": "2026-12-29T10:50:20.461Z",
+  "purpose": "TrustLayer daily transparency checkpoint signing key (Phase 0)",
+  "rotation": "On compromise or yearly: generate a new keypair, cross-sign the first checkpoint of the new key with the old key if available, publish the new public key here and in trustlayer-releases anchors/, keep old public keys listed for verifying old checkpoints.",
+  "previousKeys": []
+}
