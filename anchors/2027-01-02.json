@@ -1,0 +1,11 @@
+{
+  "checkpoint": {
+    "version": 1,
+    "date": "2027-01-02",
+    "root": "6bc469bcc3ca72c8d99853ca98193303745c66ffd9823174c3580b2019aaacdc",
+    "leafCount": 106,
+    "prevRoot": "5c4094b38c14695290775cd048141041b6bf81d51995865c926d0dd38edff02d",
+    "createdAt": "2027-01-02T05:54:23.978Z"
+  },
+  "signature": "/NYDWzTGusr+B/ibadmkK9ASuSApSTOs9vN/EVDYh9yxlrYmeUyJH1/OyuKKZrrtrMhe32Uk6SUUKpRr8J2ADQ=="
+}
